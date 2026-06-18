@@ -7,8 +7,8 @@ public class BruxoGrifinoria extends Bruxo implements Magia {
     public BruxoGrifinoria() {
     }
 
-    public BruxoGrifinoria(BruxoRequestDTO bruxoRequestDTO) {
-        super(bruxoRequestDTO);
+    public BruxoGrifinoria(String bruxoNome, String bruxoCasa) {
+        super(bruxoNome, bruxoCasa);
     }
 
     @Override

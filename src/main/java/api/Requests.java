@@ -10,7 +10,7 @@ public class Requests {
         BruxoRequestDTO bruxoRequestDTO = new BruxoRequestDTO(bruxoNome, "Grifinoria");
         System.out.println("Request: { nome: " + bruxoRequestDTO.getNome() +
                            ", casa: " + bruxoRequestDTO.getCasa() + "}");
-        BruxoGrifinoria bruxoGrifinoria = new BruxoGrifinoria(bruxoRequestDTO);
+        BruxoGrifinoria bruxoGrifinoria = new BruxoGrifinoria(bruxoRequestDTO.getNome(), bruxoRequestDTO.getCasa());
         System.out.println("---------------------");
         System.out.println("Informações");
         bruxoGrifinoria.mostrarInformacoes();
@@ -22,7 +22,9 @@ public class Requests {
         BruxoRequestDTO bruxoRequestDTO = new BruxoRequestDTO(bruxoNome, "Sonserina");
         System.out.println("Request: { nome: " + bruxoRequestDTO.getNome() +
                            ", casa: " + bruxoRequestDTO.getCasa() + "}");
-        BruxoSonserina bruxoSonserina = new BruxoSonserina(bruxoRequestDTO);
+        BruxoSonserina bruxoSonserina = new BruxoSonserina(bruxoRequestDTO.getNome(), bruxoRequestDTO.getCasa());
+        System.out.println("---------------------");
+        System.out.println("Informações");
         bruxoSonserina.mostrarInformacoes();
         bruxoSonserina.lancarFeitico();
         Responses.responseApi(bruxoSonserina);

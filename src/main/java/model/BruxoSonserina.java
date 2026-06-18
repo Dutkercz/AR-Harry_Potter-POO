@@ -7,8 +7,8 @@ public class BruxoSonserina extends Bruxo implements Magia {
     public BruxoSonserina() {
     }
 
-    public BruxoSonserina(BruxoRequestDTO bruxoRequestDTO) {
-        super(bruxoRequestDTO);
+    public BruxoSonserina(String bruxoNome, String bruxoCasa) {
+        super(bruxoNome, bruxoCasa);
     }
 
     @Override
